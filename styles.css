@@ -46,3 +46,5 @@
 .pub-links{display:flex;flex-wrap:wrap;gap:0 16px}.bibtex-button{background:none;border:0;padding:0;cursor:pointer;font-family:inherit}.bibtex-button:hover,.pub-links .small-link:hover{color:var(--green)}.service-note{font-size:14px;line-height:1.8;margin-bottom:22px}
 @media(max-width:900px){.strengths-grid{grid-template-columns:1fr}.strengths{padding-bottom:56px}}
 @media(max-width:720px){.service-column>.service-note{grid-column:1/-1}.strength{padding:22px 20px}}
+.profile-links{display:flex;flex-wrap:wrap;gap:8px 22px}.profile-links .text-link{font-size:12px;white-space:nowrap}
+@media(max-width:720px){.publication-heading .profile-links{margin-top:15px}}
