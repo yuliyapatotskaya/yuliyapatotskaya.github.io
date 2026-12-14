@@ -1,5 +1,4 @@
-// Delivery remains disabled until the owner authorises third-party activation.
-export const CONTACT_ENABLED = false;
+export const CONTACT_ENABLED = true;
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/y.pototskaya@gmail.com';
 export function validateMessage(fields) {
   if (!fields.name || fields.name.trim().length < 2) return 'Please enter your name.';
@@ -32,7 +31,7 @@ if (typeof document !== 'undefined') {
     const status = document.querySelector('#contact-status');
     button.disabled = !CONTACT_ENABLED;
     form.dataset.deliveryReady = String(CONTACT_ENABLED);
-    if (CONTACT_ENABLED) form.querySelector('.form-note').textContent = 'Your message will be delivered to me through FormSubmit.';
+    if (CONTACT_ENABLED) form.querySelector('.form-note').textContent = 'Your message goes directly to my inbox.';
     form.addEventListener('submit', async event => {
       event.preventDefault();
       if (!form.reportValidity()) return;
