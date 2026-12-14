@@ -14,4 +14,7 @@ document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListen
 document.querySelectorAll('[data-citation]').forEach(button=>button.addEventListener('click',async()=>{
   try {await navigator.clipboard.writeText(button.dataset.citation);button.textContent='Copied';document.querySelector('#citation-status').textContent='Citation copied to clipboard.';setTimeout(()=>{button.textContent='Cite';},2200);}catch{window.prompt('Copy this citation:',button.dataset.citation);}
 }));
+document.querySelectorAll('[data-bibtex]').forEach(button=>button.addEventListener('click',async()=>{
+  try {await navigator.clipboard.writeText(button.dataset.bibtex);button.textContent='Copied';document.querySelector('#citation-status').textContent='BibTeX copied to clipboard.';setTimeout(()=>{button.textContent='BibTeX';},2200);}catch{window.prompt('Copy this BibTeX entry:',button.dataset.bibtex);}
+}));
 const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();
